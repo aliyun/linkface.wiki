@@ -5,11 +5,15 @@
 
 ### 组件的基本功能包括：
 1. 端侧设备授权；
+[设备授权流程图](https://github.com/aliyun/linkface/blob/master/flowchart/%E8%AE%BE%E5%A4%87Lisence%E6%8E%88%E6%9D%83%E6%B5%81%E7%A8%8B.jpg)
 2. 人脸库管理(增删改查)；
+[人脸库管理流程图](https://github.com/aliyun/linkface/blob/master/flowchart/%E5%90%8C%E6%AD%A5%E4%BA%BA%E8%84%B8%E5%BA%93%E5%9B%BE%E7%89%87.jpg)
 3. 同步人脸库进度查询；
+[同步人脸库进度查询流程图](https://github.com/aliyun/linkface/blob/master/flowchart/%E6%9F%A5%E8%AF%A2%E4%BA%BA%E8%84%B8%E5%9B%BE%E5%B8%83%E6%8E%A7%E8%BF%9B%E5%BA%A6.jpg)
 4. 查询端侧人脸库信息；
+[查询布控成功的人脸图](https://github.com/aliyun/linkface/blob/master/flowchart/%E6%9F%A5%E8%AF%A2%E5%B8%83%E6%8E%A7%E6%88%90%E5%8A%9F%E7%9A%84%E4%BA%BA%E8%84%B8%E5%9B%BE.jpg)
 5. 人脸比对事件上报；
-6. 人脸检测事件上报。
+[人脸比对事件上报](https://github.com/aliyun/linkface/blob/master/flowchart/%E4%BA%BA%E8%84%B8%E6%AF%94%E5%AF%B9%E4%BA%8B%E4%BB%B6%E4%B8%8A%E6%8A%A5.jpg)
 
 ### 源码结构说明：
 1. 源码都在facedoor目录下；
